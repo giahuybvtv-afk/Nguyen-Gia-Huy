@@ -1,0 +1,56 @@
+# Site settings
+title: Nguyen Gia Huy
+subtitle: Ph.D. Candidate in Plant Protection
+email: giahuybvtv@gmail.com
+description: >
+  Research Fellow specializing in Molecular Plant Physiology, Phytochemistry & Sustainable Biocontrol
+  at Can Tho University, Vietnam.
+
+# Base URL
+url: "https://giahuybvtv-afk.github.io"
+baseurl: "/Nguyen-Gia-Huy"
+
+# Author/Owner info
+author: Nguyen Gia Huy
+affiliation: Can Tho University
+affiliation_url: https://www.ctu.edu.vn
+address: Lab ATL 5.19, High-Tech Building, Campus II, Can Tho, Vietnam
+phone: "+84 919 926 627"
+orcid: 0009-0002-6009-7089
+scholar: jj9AofsAAAAJ
+researchgate: Huy-Nguyen-855
+
+# Social links
+social:
+  - label: "Email"
+    icon: "fas fa-envelope"
+    url: "mailto:giahuybvtv@gmail.com"
+  - label: "Phone"
+    icon: "fas fa-phone"
+    url: "tel:+84919926627"
+  - label: "Google Scholar"
+    icon: "fas fa-graduation-cap"
+    url: "https://scholar.google.com/citations?user=jj9AofsAAAAJ"
+  - label: "ORCID"
+    icon: "fab fa-orcid"
+    url: "https://orcid.org/0009-0002-6009-7089"
+  - label: "ResearchGate"
+    icon: "fab fa-researchgate"
+    url: "https://www.researchgate.net/profile/Huy-Nguyen-855"
+  - label: "LinkedIn"
+    icon: "fab fa-linkedin"
+    url: "https://linkedin.com/in/nguyengiahuy"
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
