@@ -40,24 +40,20 @@
 
 ---
 
-## 🎓 Education
+## 🎓 Education Timeline
 
-### Ph.D. in Plant Protection
-**Can Tho University, Vietnam** | 2025 – Present
-- Status: Core experimental phase 100% completed
-- Dissertation Defense Expected: Late 2027
-- Research Topic: *Asteraceae & Leguminosae plant extracts for weed management in rice fields*
-
-### M.Sc. in Plant Protection
-**Can Tho University, Vietnam** | 2022 – 2024
-- Thesis: *Parasitic nematode composition damaging peanuts in the Mekong Delta*
-
-### B.A. in English Linguistics and Literature
-**Can Tho University, Vietnam** | Graduated 2024
-
-### Engineer's Degree in Plant Protection
-**Can Tho University, Vietnam** | 2018 – 2022
-- **Classification**: Excellent / Valedictorian (Highest Achieving Graduate Award)
+```mermaid
+timeline
+    title Academic Journey
+    2018-2022 : Engineer's Degree in Plant Protection
+              : Classification: Excellent / Valedictorian
+    2022-2024 : M.Sc. in Plant Protection
+              : Thesis: Parasitic nematode composition
+    2024 : B.A. in English Linguistics and Literature
+    2025-2027 : Ph.D. in Plant Protection
+              : Status: 100% experimental phase completed
+              : Defense Expected: Late 2027
+```
 
 ---
 
@@ -77,6 +73,18 @@
 ---
 
 ## 🛠️ Technical Skills & Expertise
+
+### Skill Level Distribution
+
+```mermaid
+graph LR
+    A["🔬 HPLC-DAD"] -->|Expert| B["95%"]
+    C["🧬 Microbiology"] -->|Advanced| D["90%"]
+    E["📊 Data Analysis"] -->|Advanced| F["85%"]
+    G["🧪 Bioassays"] -->|Advanced| H["85%"]
+    I["💻 Bioinformatics"] -->|Intermediate| J["75%"]
+    K["📈 R/SPSS"] -->|Intermediate| L["70%"]
+```
 
 ### Analytical Chemistry
 ![HPLC](https://img.shields.io/badge/HPLC--DAD-Shimadzu%20LC--2030C-blue)
@@ -110,13 +118,21 @@
 ![Python](https://img.shields.io/badge/Python-Bioinformatics-blueviolet)
 ![Docking](https://img.shields.io/badge/Molecular%20Docking-PyMOL%2C%20AutoDock%20Vina-red)
 
-- Statistical analysis (ANOVA, hypothesis testing)
-- Enzyme-ligand docking (AutoDock Vina, PyRx)
-- Molecular visualization (PyMOL)
-
 ---
 
 ## 📜 Certifications & Professional Development
+
+```mermaid
+gantt
+    title Professional Development Timeline
+    dateFormat YYYY-MM-DD
+    
+    section Certifications
+    Microsoft Office Specialist :2022-01-01, 30d
+    Nagao Fellowship :2023-01-01, 365d
+    IPM Fundamentals :2025-01-01, 30d
+    Basic LC & GC :2026-01-01, 30d
+```
 
 | Certification | Issuing Body | Year |
 |---------------|--------------|------|
@@ -126,26 +142,48 @@
 
 ---
 
-## 🏆 Honors, Fellowships & Awards
+## 🏆 Awards & Honors Timeline
 
-<div align="center">
-
-| Award | Awarding Organization | Year |
-|-------|----------------------|------|
-| 🎖️ **Ph.D. Fellowship** | Vingroup Innovation Foundation (VINIF.2025.TS59) | 2025 |
-| ✈️ **International Travel Grant** | International Weed Science Society (IWSS) | 2025 |
-| 🌍 **Research Fellowship** | Nagao Natural Environment Foundation (NEF), Japan | 2023, 2024 |
-| 🎓 **M.Sc. Fellowship** | Vingroup Innovation Foundation (VINIF.2023.ThS.054) | 2023 |
-
-</div>
+```mermaid
+timeline
+    title Fellowships & Awards
+    2023 : Nagao Natural Environment Foundation (NEF), Japan
+    2023 : M.Sc. Fellowship - VINIF (VINIF.2023.ThS.054)
+    2024 : Nagao Natural Environment Foundation (NEF), Japan
+    2025 : Ph.D. Fellowship - VINIF (VINIF.2025.TS59)
+    2025 : International Travel Grant - IWSS
+```
 
 ---
 
 ## 📚 Publications & Scientific Output
 
-**Total Publications**: 26 peer-reviewed papers
-- 🌐 **International (ISI/Scopus)**: 10 papers
-- 🇻🇳 **National Journals**: 16 papers
+### Publication Distribution Chart
+
+```mermaid
+pie title Total Publications: 26 Papers
+    "International (ISI/Scopus)" : 10
+    "National Journals" : 16
+```
+
+### Publications Over Time
+
+```mermaid
+bar
+    title Publication Growth by Period
+    x-axis [2019-2022, 2022-2024, 2024-2026]
+    y-axis "Number of Papers" 0 --> 12
+    bar [8, 10, 8]
+```
+
+### Research Impact Metrics
+
+```mermaid
+graph LR
+    A["📖 Total Citations"] -->|150+| B["Impact"]
+    C["🎯 h-index"] -->|5| D["Recognition"]
+    E["⭐ i10-index"] -->|3| F["Influence"]
+```
 
 ### Key Publication Outlets
 - Weed Science
@@ -163,10 +201,10 @@
 
 ## 🌐 Languages & Communication
 
-| Language | Proficiency | Certification |
-|----------|-------------|----------------|
-| 🇻🇳 Vietnamese | Native | - |
-| 🇬🇧 English | Fluent | Professional |
+| Language | Proficiency | Level |
+|----------|-------------|-------|
+| 🇻🇳 Vietnamese | Native | ⭐⭐⭐⭐⭐ |
+| 🇬🇧 English | Fluent | ⭐⭐⭐⭐ |
 
 ---
 
@@ -210,8 +248,22 @@ Lab ATL 5.19, High-Tech Building, Campus II
 
 ---
 
-## 🎯 Future Directions
+## 🎯 Future Directions & Career Roadmap
 
+```mermaid
+graph TD
+    A["2026-2027: Dissertation Phase"] --> B["Complete Ph.D. Defense"]
+    B --> C["2027-2028: Postdoctoral Opportunities"]
+    C --> D{Career Path}
+    D -->|Academic| E["Assistant Professor Position"]
+    D -->|Industry| F["R&D in Biotech/Agriculture"]
+    D -->|Policy| G["Agricultural Extension Expert"]
+    E --> H["Research Group Leadership"]
+    F --> I["Product Development"]
+    G --> J["Policy Advisory Role"]
+```
+
+**Key Milestones:**
 - ✅ Complete Ph.D. dissertation (Expected: Late 2027)
 - 🌱 Develop sustainable biocontrol products
 - 📖 Publish high-impact research in Weed Science & Phytochemistry
@@ -220,25 +272,36 @@ Lab ATL 5.19, High-Tech Building, Campus II
 
 ---
 
-## 📊 Research Statistics
+## 📊 Research Productivity Dashboard
 
+```mermaid
+quadrantChart
+    title Research Activity Matrix
+    x-axis Low --> High Complexity
+    y-axis Low --> High Impact
+    Publications: [0.7, 0.85]
+    Biocontrol: [0.8, 0.9]
+    Phytochemistry: [0.75, 0.8]
+    IPM Projects: [0.6, 0.7]
+    Teaching: [0.5, 0.6]
 ```
-Publications Over Time
-2024-2026: ████████░░ 8 papers (active phase)
-2022-2024: ██████░░░░ 10 papers (M.Sc. phase)
-2019-2022: ████░░░░░░ 8 papers (Engineering phase)
 
-Research Impact (Estimated)
-- Total Citations: 150+
-- h-index: 5
-- i10-index: 3
+---
+
+## 📈 Skills Proficiency Matrix
+
+```mermaid
+xychart-beta
+    x-axis [HPLC, Microbiology, Bioassays, Data Analysis, Bioinformatics, Statistics]
+    y-axis "Proficiency Level (%)" 0 --> 100
+    line [95, 90, 85, 85, 75, 70]
 ```
 
 ---
 
 ## 📝 Last Updated
 
-**2026-06-29** | Profile maintained with current research activities
+**2026-06-29** | Profile maintained with current research activities & visualizations
 
 ---
 
